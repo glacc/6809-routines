@@ -1,0 +1,24 @@
+VIA_ORB    equ VIA_BASE+$0
+VIA_ORA    equ VIA_BASE+$1
+
+VIA_DDRB   equ VIA_BASE+$2
+VIA_DDRA   equ VIA_BASE+$3
+
+VIA_T1_L   equ VIA_BASE+$4
+VIA_T1C_H  equ VIA_BASE+$5
+VIA_T1L_L  equ VIA_BASE+$6
+VIA_T1L_H  equ VIA_BASE+$7
+
+VIA_T2_L   equ VIA_BASE+$8
+VIA_T2C_H  equ VIA_BASE+$9
+
+VIA_SR     equ VIA_BASE+$A
+
+VIA_ACR    equ VIA_BASE+$B
+
+VIA_PCR    equ VIA_BASE+$C
+
+VIA_IFR    equ VIA_BASE+$D
+VIA_IER    equ VIA_BASE+$E
+
+VIA_ORA_NH equ VIA_BASE+$F

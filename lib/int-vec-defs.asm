@@ -1,0 +1,7 @@
+VEC_RST  equ $FFFE
+VEC_NMI  equ $FFFC
+VEC_SWI  equ $FFFA
+VEC_IRQ  equ $FFF8
+VEC_FIRQ equ $FFF6
+VEC_SWI2 equ $FFF4
+VEC_SWI3 equ $FFF2

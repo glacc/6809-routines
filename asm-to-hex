@@ -1,0 +1,17 @@
+#!/bin/bash
+
+SWD="$(dirname "$(realpath "$0")")"
+
+for src_file in "${@:1}"; do
+    out_file_basename=${src_file%.*}
+    if [[ -z "$out_file_basename" ]]; then
+        continue;
+    fi
+    
+    out_file="$out_file_basename.hex"
+
+    CMD="asm6809 -v --setdp=\$00 -H -o $out_file $src_file"
+
+    echo "$CMD"
+    $CMD
+done
